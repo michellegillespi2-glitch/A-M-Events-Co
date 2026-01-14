@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A | M Events Co.</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&family=Allura&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #f7f3ee;
+      --white: #ffffff;
+      --text: #1e1e1e;
+      --muted: #7a746c;
+      --nude: #d8cfc2;
+      --blush: #e7c9c1;
+      --sage: #c9d3c1;
+      --sand: #efe6da;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: linear-gradient(180deg, var(--bg), var(--sand));
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a { text-decoration: none; color: inherit; }
+
+    /* COVER */
+    header {
+      padding: 100px 20px 130px;
+      text-align: center;
+      background: linear-gradient(180deg, var(--sand), var(--bg));
+    }
+
+    .logo {
+      width: 150px;
+      height: 150px;
+      border-radius: 50%;
+      background: linear-gradient(145deg, var(--blush), var(--nude));
+      margin: 0 auto 25px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border: 2px solid var(--sage);
+    }
+
+    .logo span {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.3rem;
+      letter-spacing: 3px;
+    }
+
+    header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 3.3rem;
+      margin-bottom: 10px;
+    }
+
+    header h1 em {
+      font-family: 'Allura', cursive;
+      font-style: normal;
+      font-size: 3.6rem;
+      color: var(--muted);
+    }
+
+    header p {
+      color: var(--muted);
+      max-width: 680px;
+      margin: 25px auto 0;
+      font-size: 1.1rem;
+    }
+
+    section {
+      padding: 90px 20px;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.4rem;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    h2 span {
+      font-family: 'Allura', cursive;
+      font-size: 2.8rem;
+      color: var(--muted);
+    }
+
+    .subtitle {
+      text-align: center;
+      color: var(--muted);
+      margin-bottom: 60px;
+    }
+
+    /* STORY */
+    .story {
+      background: linear-gradient(145deg, var(--white), var(--sand));
+      border-radius: 35px;
+      padding: 65px;
+      max-width: 900px;
+      margin: auto;
+    }
+
+    /* CATALOGUE */
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: var(--white);
+      border-radius: 30px;
+      padding: 35px;
+      box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+    }
+
+    .card h3 {
+      margin-bottom: 10px;
+      font-weight: 500;
+    }
+
+    .item {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin: 12px 0;
+    }
+
+    .item input {
+      width: 60px;
+      padding: 6px;
+      border-radius: 10px;
+      border: 1px solid var(--nude);
+      text-align: center;
+    }
+
+    /* QUOTE BOX */
+    .quote {
+      margin-top: 50px;
+      background: linear-gradient(145deg, var(--blush), var(--nude));
+      border-radius: 35px;
+      padding: 45px;
+      text-align: center;
+    }
+
+    .quote h3 {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      margin-bottom: 10px;
+    }
+
+    .total {
+      font-size: 2rem;
+      font-weight: 500;
+      margin: 15px 0;
+    }
+
+    /* PACKAGES */
+    .package {
+      border: 1px solid var(--sage);
+      background: linear-gradient(145deg, var(--white), var(--sand));
+    }
+
+    /* CONTACT */
+    .contact {
+      background: linear-gradient(145deg, var(--white), var(--sand));
+      border-radius: 40px;
+      padding: 75px 30px;
+      text-align: center;
+    }
+
+    .buttons a {
+      display: inline-block;
+      margin: 10px;
+      padding: 14px 34px;
+      border-radius: 45px;
+      background: linear-gradient(145deg, var(--sage), var(--nude));
+      font-weight: 500;
+    }
+
+    /* WHATSAPP FLOAT */
+    .whatsapp {
+      position: fixed;
+      bottom: 25px;
+      right: 25px;
+      background: #25D366;
+      color: white;
+      padding: 16px 22px;
+      border-radius: 50px;
+      font-weight: 500;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+      z-index: 1000;
+    }
+
+    footer {
+      text-align: center;
+      padding: 50px 20px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    @media (max-width: 768px) {
+      header h1 { font-size: 2.4rem; }
+      header h1 em { font-size: 2.6rem; }
+      .story { padding: 40px 25px; }
+    }
+  </style>
+</head>
+<body>
+
+<a href="#" class="whatsapp">Enquire on WhatsApp</a>
+
+<header>
+  <div class="logo"><span>A | M</span></div>
+  <h1>A <em>|</em> M Events Co.</h1>
+  <p>Luxury boho décor & intimate event styling with soft tones, layered textures and refined details.</p>
+</header>
+
+<section>
+  <h2>Our <span>Story</span></h2>
+  <p class="subtitle">How it all began</p>
+  <div class="story">
+    <p>
+      A | M Events Co. was born from a shared passion for creating beautiful, calm and meaningful spaces.
+      What started as styling intimate celebrations quickly grew into a desire to offer thoughtfully curated
+      décor and seamless event experiences.
+      <br><br>
+      Inspired by boho elements, nude palettes and modern luxury, we believe every celebration deserves
+      to feel intentional, personal and effortlessly elegant.
+    </p>
+  </div>
+</section>
+
+<section>
+  <h2>Décor <span>Catalogue</span></h2>
+  <p class="subtitle">Select quantities to receive an instant estimate</p>
+
+  <div class="grid" id="catalogue">
+    <div class="card">
+      <h3>Table Essentials</h3>
+      <div class="item">Plates (R20)<input type="number" data-price="20" min="0"></div>
+      <div class="item">Cutlery Sets (R25)<input type="number" data-price="25" min="0"></div>
+      <div class="item">Glassware (R15)<input type="number" data-price="15" min="0"></div>
+      <div class="item">Napkins (R10)<input type="number" data-price="10" min="0"></div>
+    </div>
+
+    <div class="card">
+      <h3>Styling & Décor</h3>
+      <div class="item">Boho Décor Pieces (R120)<input type="number" data-price="120" min="0"></div>
+      <div class="item">Table Runners (R80)<input type="number" data-price="80" min="0"></div>
+      <div class="item">Candles & Holders (R60)<input type="number" data-price="60" min="0"></div>
+      <div class="item">Florals (Artificial) (R150)<input type="number" data-price="150" min="0"></div>
+    </div>
+
+    <div class="card">
+      <h3>Large Items</h3>
+      <div class="item">Backdrop (R650)<input type="number" data-price="650" min="0"></div>
+      <div class="item">Balloon Installations (R850)<input type="number" data-price="850" min="0"></div>
+      <div class="item">Tables (R450)<input type="number" data-price="450" min="0"></div>
+      <div class="item">Chairs (R45)<input type="number" data-price="45" min="0"></div>
+    </div>
+  </div>
+
+  <div class="quote">
+    <h3>Your Estimated Quote</h3>
+    <div class="total">R <span id="total">0</span></div>
+    <p>*Excludes setup, cleanup & travel fees</p>
+  </div>
+</section>
+
+<section>
+  <h2>Event <span>Packages</span></h2>
+  <p class="subtitle">All-in-one styled options</p>
+  <div class="grid">
+    <div class="card package"><h3>Intimate Event</h3><p>Up to 20 guests</p><p>From R3 500</p></div>
+    <div class="card package"><h3>Standard Celebration</h3><p>Up to 40 guests</p><p>From R5 500</p></div>
+    <div class="card package"><h3>Styled Experience</h3><p>Up to 60 guests</p><p>From R7 500</p></div>
+  </div>
+  <p class="subtitle" style="margin-top:40px;">Setup & cleanup from R500 · Travel fee calculated per km</p>
+</section>
+
+<section>
+  <div class="contact">
+    <h2>Get <span>In Touch</span></h2>
+    <p class="subtitle">Instagram · Facebook · WhatsApp</p>
+    <div class="buttons">
+      <a href="#">WhatsApp</a>
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  © 2026 A | M Events Co. · Luxury Boho Event Styling
+</footer>
+
+<script>
+  const inputs = document.querySelectorAll('#catalogue input');
+  const totalEl = document.getElementById('total');
+
+  inputs.forEach(input => {
+    input.addEventListener('input', () => {
+      let total = 0;
+      inputs.forEach(i => {
+        total += (i.value || 0) * i.dataset.price;
+      });
+      totalEl.textContent = total.toLocaleString();
+    });
+  });
+</script>
+
+</body>
+</html>
